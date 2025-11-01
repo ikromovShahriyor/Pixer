@@ -1,3 +1,7 @@
+@media (max-width: 768px) {
+  /* bu yerga telefon uchun style yoziladi */
+}
+
 * {
     padding: 0;
     margin: 0;
@@ -8,7 +12,6 @@
     max-width: 1140px;
     width: 100%;
     margin: auto;
-    padding: 0 15px;
 }
 
 .nav__bg {
@@ -539,5 +542,157 @@ a {
     line-height: 130%;
     letter-spacing: 0%;
     text-align: center;
+    color: #000000;
+    margin-top: 1373px;
+    margin-left: 450px;
+    position: absolute;
+}
+
+.malumot__p {
+    width: 719px;
+    height: 48px;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    margin-left: 280px;
+    text-align: center;
+    margin-top: 1420px;
+    position: absolute;
+
+}
+
+.info1__h3 {
+    width: 277px;
+    height: 26px;
+    opacity: 1;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 130%;
+    letter-spacing: 0%;
+    margin-left: 550px;
+    text-align: center;
+    margin-top: 1660px;
+    position: absolute;
+}
+
+.malumotlar__img1 {
+    margin-top: 1570px;
+    margin-left: 234px;
+    position: absolute;
+}
+
+.info1__p {
+    width: 493px;
+    height: 48px;
+    opacity: 1;
+    font-weight: 400;
+    margin-top: 1680px;
+    margin-left: 569px;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    position: absolute;
+
+}
+
+.malumotlar__img2 {
+    margin-top: 1920px;
+    margin-left: 750px;
+    position: absolute;
+}
+
+.info2__h3 {
+    width: 355px;
+    height: 26px;
+    opacity: 1;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 130%;
+    letter-spacing: 0%;
+    text-align: center;
+    margin-top: 2000px;
+    margin-left: 200px;
+    position: absolute;
+
+
+}
+
+.info2__p {
+    width: 719px;
+    height: 24px;
+    opacity: 1;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    margin-top: 2020px;
+    margin-left: 225px;
+    position: absolute;
+
+}
+
+.malumotlar__img3 {
+    margin-top: 2200px;
+    margin-left: 220px;
+    position: absolute;
+}
+
+.info3__h3 {
+    width: 303px;
+    height: 26px;
+    opacity: 1;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 130%;
+    letter-spacing: 0%;
+    text-align: center;
+    margin-top: 2300px;
+    margin-left: 560px;
+    position: absolute;
+}
+
+.info3__p {
+    width: 719px;
+    height: 24px;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    margin-top: 2320px;
+    margin-left: 580px;
+    position: absolute;
+
+}
+
+.malumotlar__img4 {
+    margin-top: 2530px;
+    margin-left: 750px;
+    position: absolute;
+}
+
+.info4__h4 {
+    width: 303px;
+    height: 26px;
+    opacity: 1;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 130%;
+    letter-spacing: 0%;
+    text-align: center;
+    margin-top: 2600px;
+    margin-left: 235px;
+    position: absolute;
+}
+
+.info4__p {
+    width: 719px;
+    height: 24px;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    margin-top: 2625px;
+    margin-left: 235px;
     position: absolute;
 }
