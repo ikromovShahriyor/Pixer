@@ -527,3 +527,17 @@ a {
     text-underline-position: from-font;
     position: absolute;
 }
+
+
+
+/* main malumot */
+
+.malumot__h2 {
+    width: 262px;
+    height: 31px;
+    font-size: 24px;
+    line-height: 130%;
+    letter-spacing: 0%;
+    text-align: center;
+    position: absolute;
+}
